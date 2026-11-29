@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:57:40.247Z",
+  "generatedAt": "2026-11-29T13:21:14.247Z",
   "sources": [
     {
       "store": "SPAR Arden",
@@ -31,22 +31,22 @@
           "source": "SPAR Arden"
         },
         {
-          "id": "spar-monster-energy-ultra-zero",
-          "item": "Monster Energy Ultra Zero",
-          "detail": "50 CL",
-          "price": 10,
-          "oldPrice": null,
-          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5060337502290.600x600.jpg",
-          "color": "#b38b32",
-          "source": "SPAR Arden"
-        },
-        {
           "id": "spar-lurpak-smør-saltet",
           "item": "Lurpak Smør Saltet",
           "detail": "200 GR",
           "price": 10,
           "oldPrice": 27.95,
           "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5740900403383.600x600.jpg",
+          "color": "#b38b32",
+          "source": "SPAR Arden"
+        },
+        {
+          "id": "spar-monster-energy",
+          "item": "Monster Energy",
+          "detail": "50 CL",
+          "price": 10,
+          "oldPrice": null,
+          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5060337502900.600x600.jpg",
           "color": "#6f7b3c",
           "source": "SPAR Arden"
         }
