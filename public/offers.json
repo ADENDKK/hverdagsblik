@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:46:50.779Z",
+  "generatedAt": "2026-12-04T05:11:36.894Z",
   "sources": [
     {
       "store": "SPAR Arden",
@@ -7,8 +7,8 @@
       "latitude": 56.769225,
       "longitude": 9.858268,
       "flyerUrl": "https://spar.dk/ugensavis",
-      "validFrom": "2026-11-27",
-      "validTo": "2026-12-03",
+      "validFrom": null,
+      "validTo": null,
       "offers": [
         {
           "id": "spar-lurpak-smørbar-saltet",
