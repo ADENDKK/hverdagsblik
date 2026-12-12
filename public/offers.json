@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:49:14.102Z",
+  "generatedAt": "2026-12-12T19:37:15.635Z",
   "sources": [
     {
       "store": "SPAR Arden",
@@ -21,22 +21,22 @@
           "source": "SPAR Arden"
         },
         {
-          "id": "spar-matilde-kakaoskummetmælk",
-          "item": "Matilde Kakaoskummetmælk",
-          "detail": "1 LT",
-          "price": 15,
-          "oldPrice": null,
-          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5704062370846.600x600.jpg",
-          "color": "#3d719b",
-          "source": "SPAR Arden"
-        },
-        {
           "id": "spar-beau-herregårdsrødkål-1-4",
           "item": "Beau Herregårdsrødkål 1/4",
           "detail": "720 GR",
           "price": 20,
           "oldPrice": null,
           "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5701018039628.600x600.jpg",
+          "color": "#3d719b",
+          "source": "SPAR Arden"
+        },
+        {
+          "id": "spar-matilde-kakaoskummetmælk",
+          "item": "Matilde Kakaoskummetmælk",
+          "detail": "1 LT",
+          "price": 15,
+          "oldPrice": null,
+          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5704062370846.600x600.jpg",
           "color": "#b38b32",
           "source": "SPAR Arden"
         },
