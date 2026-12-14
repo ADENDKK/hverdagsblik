@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:02:17.498Z",
+  "generatedAt": "2026-12-14T20:49:22.634Z",
   "sources": [
     {
       "store": "SPAR Arden",
@@ -62,23 +62,13 @@
       "validTo": "2026-12-16",
       "offers": [
         {
-          "id": "365-QPDaTOYwssP0dJzswk2d3",
-          "item": "Coop ovnklar flæskesteg",
-          "detail": "0.5 kg",
-          "price": 8.95,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-1.webp&w=300&x1r=0.03&x2r=0.42&y1r=0.56&y2r=0.94&s=e5b9b5c4f076a3a29e77249d60a8969c",
-          "color": "#1f6b4f",
-          "source": "365avisen"
-        },
-        {
           "id": "365-_x_AIiXqnTrby4Lfzy4ai",
           "item": "Lurpak smør eller smørbar",
           "detail": "200 g",
           "price": 15,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-1.webp&w=300&x1r=0.43&x2r=0.96&y1r=0.55&y2r=0.94&s=ffc310465997a7449318c32c656e1fad",
-          "color": "#d87043",
+          "color": "#1f6b4f",
           "source": "365avisen"
         },
         {
@@ -88,7 +78,7 @@
           "price": 79,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-1.webp&w=300&x1r=0.03&x2r=0.5&y1r=0.15&y2r=0.55&s=18ab09766b8efaf5b897fb0456dadf3a",
-          "color": "#8a4f7d",
+          "color": "#d87043",
           "source": "365avisen"
         },
         {
@@ -98,37 +88,17 @@
           "price": 15,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-1.webp&w=300&x1r=0.51&x2r=0.97&y1r=0.22&y2r=0.55&s=6cb870ac1f4f42208a3c9c484dd63b3a",
+          "color": "#8a4f7d",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-QPDaTOYwssP0dJzswk2d3",
+          "item": "Coop ovnklar flæskesteg",
+          "detail": "0.5 kg",
+          "price": 8.95,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-1.webp&w=300&x1r=0.03&x2r=0.42&y1r=0.56&y2r=0.94&s=e5b9b5c4f076a3a29e77249d60a8969c",
           "color": "#3d719b",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-IGoHkEYZfk_tT1xKZcDb3",
-          "item": "Ribena",
-          "detail": "85 cl",
-          "price": 20,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-2.webp&w=300&x1r=0.51&x2r=0.98&y1r=0.04&y2r=0.495&s=0e94daca03393d8eefced44da08317fa",
-          "color": "#b38b32",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-D0rNMZn6E9n-PoLTQEf_A",
-          "item": "Cirkel Kaffe, Gevalia eller Café Noir formalet kaffe eller Cirkel Kaffe hele bønner",
-          "detail": "400-500 g",
-          "price": 45,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-2.webp&w=300&x1r=0.02&x2r=0.5&y1r=0.02&y2r=0.495&s=8ae47a593a48d64a608fcb56ee760f43",
-          "color": "#6f7b3c",
-          "source": "365avisen"
-        },
-        {
-          "id": "365--CcUt0q6UbMGrVObuNZaW",
-          "item": "Xtra! kyllingebryst eller -inderfilet",
-          "detail": "600 g",
-          "price": 39,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-2.webp&w=300&x1r=0.02&x2r=0.5&y1r=0.495&y2r=0.835&s=b37ad68756f6b969220ad4c62f87e411",
-          "color": "#1f6b4f",
           "source": "365avisen"
         },
         {
@@ -137,28 +107,38 @@
           "detail": "750-850 g",
           "price": 15,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-2.webp&w=300&x1r=0.51&x2r=0.98&y1r=0.5&y2r=0.835&s=58203f36426f995462c6adc162d97975",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-2.webp&w=300&x1r=0.494&x2r=0.98&y1r=0.5&y2r=0.843&s=1b09b459203766511c12a751288c0714",
+          "color": "#b38b32",
+          "source": "365avisen"
+        },
+        {
+          "id": "365--CcUt0q6UbMGrVObuNZaW",
+          "item": "Xtra! kyllingebryst eller -inderfilet",
+          "detail": "600 g",
+          "price": 39,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-2.webp&w=300&x1r=0.012&x2r=0.508&y1r=0.495&y2r=0.843&s=caf6ea311235e4c1ed28be57f7b6a54d",
+          "color": "#6f7b3c",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-IGoHkEYZfk_tT1xKZcDb3",
+          "item": "Ribena",
+          "detail": "85 cl",
+          "price": 20,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-2.webp&w=300&x1r=0.502&x2r=0.98&y1r=0.056&y2r=0.503&s=9d7f62094e39bd6311d534c9ce14a0bd",
+          "color": "#1f6b4f",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-D0rNMZn6E9n-PoLTQEf_A",
+          "item": "Cirkel Kaffe, Gevalia eller Café Noir formalet kaffe eller Cirkel Kaffe hele bønner",
+          "detail": "400-500 g",
+          "price": 45,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-2.webp&w=300&x1r=0.004&x2r=0.532&y1r=0.02&y2r=0.503&s=6a681ef40a6c0744816c5358be483e1b",
           "color": "#d87043",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-6YtPTsdgKqYorKQ0f5NSi",
-          "item": "Herregårdsrødkål",
-          "detail": "720 g",
-          "price": 12,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-4.webp&w=300&x1r=0.03&x2r=0.495&y1r=0.655&y2r=0.96&s=9d343adc5dcaf75133fa6d000371c4e0",
-          "color": "#8a4f7d",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-SGk7Pbx-PL8yq_7PAgq3r",
-          "item": "BORNHOLMERGRISEN hakket grisekød 8-12% eller julemedister",
-          "detail": "400 g",
-          "price": 25,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-4.webp&w=300&x1r=0.515&x2r=0.96&y1r=0.655&y2r=0.96&s=f749bf44bb04c50d976b626fe2acf92a",
-          "color": "#3d719b",
           "source": "365avisen"
         },
         {
@@ -167,8 +147,8 @@
           "detail": "1000 g",
           "price": 59,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-4.webp&w=300&x1r=0.04&x2r=0.485&y1r=0.38&y2r=0.64&s=7697e0e1871eeef267f0fb75b2968a3e",
-          "color": "#b38b32",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-4.webp&w=300&x1r=0.024&x2r=0.501&y1r=0.372&y2r=0.648&s=8b164ad81ec1941bc9a0bedb04789e0c",
+          "color": "#8a4f7d",
           "source": "365avisen"
         },
         {
@@ -177,38 +157,28 @@
           "detail": "1.5 kg",
           "price": 12,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-4.webp&w=300&x1r=0.515&x2r=0.96&y1r=0.34&y2r=0.64&s=806c90e2daefd3733a2cbf48bde95bd1",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-4.webp&w=300&x1r=0.507&x2r=0.968&y1r=0.34&y2r=0.648&s=1f0c3f645e2c01786c7984bb90f2345b",
+          "color": "#3d719b",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-6YtPTsdgKqYorKQ0f5NSi",
+          "item": "Herregårdsrødkål",
+          "detail": "720 g",
+          "price": 12,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-4.webp&w=300&x1r=0&x2r=0.519&y1r=0.639&y2r=0.968&s=8e5416d2e058af40179a568668f6c2d4",
+          "color": "#b38b32",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-SGk7Pbx-PL8yq_7PAgq3r",
+          "item": "BORNHOLMERGRISEN hakket grisekød 8-12% eller julemedister",
+          "detail": "400 g",
+          "price": 25,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-4.webp&w=300&x1r=0.499&x2r=0.976&y1r=0.639&y2r=0.968&s=750c1ed93a6084f8a5151aa188263b32",
           "color": "#6f7b3c",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-_Q8eGHw0DqhfYGxL8J05o",
-          "item": "Confit De Canard",
-          "detail": "750 g",
-          "price": 89,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-5.webp&w=300&x1r=0.04&x2r=0.48&y1r=0.65&y2r=0.96&s=f88bf36075a649f33272df96043283fe",
-          "color": "#1f6b4f",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-qFBqDuoesBA8aFMlgHFyY",
-          "item": "Andebryst",
-          "detail": "160-200 g",
-          "price": 15,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-5.webp&w=300&x1r=0.51&x2r=0.96&y1r=0.65&y2r=0.96&s=004e99b20e1c5f8f2363e58ad5800eb2",
-          "color": "#d87043",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-Q9COBpC3dpEqvi9nZ9147",
-          "item": "Gustav landand",
-          "detail": "3000 g",
-          "price": 79,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-5.webp&w=300&x1r=0.04&x2r=0.48&y1r=0.09&y2r=0.64&s=771d0f672d11e53f4fae9ddac6f1e183",
-          "color": "#8a4f7d",
           "source": "365avisen"
         },
         {
@@ -218,37 +188,37 @@
           "price": 12,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-5.webp&w=300&x1r=0.53&x2r=0.95&y1r=0.17&y2r=0.64&s=5bf0552198f03a6874806066a452d31c",
-          "color": "#3d719b",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-XDgcZVkeYj0h-CgLaSZOx",
-          "item": "Coop sild",
-          "detail": "245-490 g",
-          "price": 17,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-6.webp&w=300&x1r=0.5&x2r=0.98&y1r=0.14&y2r=0.54&s=f06d7aea0fd2b109b0d46c01736269c5",
-          "color": "#b38b32",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-e4UYlSBHr0WQkuZ2qTOfm",
-          "item": "Coop bacon i skiver eller i tern*",
-          "detail": "100-150 g",
-          "price": 12,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-6.webp&w=300&x1r=0.03&x2r=0.5&y1r=0.54&y2r=0.96&s=900ce30e4fc994c05525a07327875e10",
-          "color": "#6f7b3c",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-OwZ2IKgH8KlOLPIPX9Q3q",
-          "item": "Pålækker pålæg*",
-          "detail": "90-100 g",
-          "price": 12,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-6.webp&w=300&x1r=0.5&x2r=0.98&y1r=0.54&y2r=0.96&s=9eac695fe4cf336439f9a4d79cb67380",
           "color": "#1f6b4f",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-Q9COBpC3dpEqvi9nZ9147",
+          "item": "Gustav landand",
+          "detail": "3000 g",
+          "price": 79,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-5.webp&w=300&x1r=0.04&x2r=0.48&y1r=0.09&y2r=0.64&s=771d0f672d11e53f4fae9ddac6f1e183",
+          "color": "#d87043",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-qFBqDuoesBA8aFMlgHFyY",
+          "item": "Andebryst",
+          "detail": "160-200 g",
+          "price": 15,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-5.webp&w=300&x1r=0.51&x2r=0.96&y1r=0.65&y2r=0.96&s=004e99b20e1c5f8f2363e58ad5800eb2",
+          "color": "#8a4f7d",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-_Q8eGHw0DqhfYGxL8J05o",
+          "item": "Confit De Canard",
+          "detail": "750 g",
+          "price": 89,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-5.webp&w=300&x1r=0.04&x2r=0.48&y1r=0.65&y2r=0.96&s=f88bf36075a649f33272df96043283fe",
+          "color": "#3d719b",
           "source": "365avisen"
         },
         {
@@ -258,17 +228,37 @@
           "price": 22,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-6.webp&w=300&x1r=0.01&x2r=0.51&y1r=0.02&y2r=0.54&s=429daf37cbd0bb89e557e2332258a043",
-          "color": "#d87043",
+          "color": "#b38b32",
           "source": "365avisen"
         },
         {
-          "id": "365-iZ8hbYaXH8T4aHEeuq3ga",
-          "item": "Karolines Køkken risalamande",
-          "detail": "150 g",
-          "price": 8,
+          "id": "365-OwZ2IKgH8KlOLPIPX9Q3q",
+          "item": "Pålækker pålæg*",
+          "detail": "90-100 g",
+          "price": 12,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-7.webp&w=300&x1r=0.51&x2r=0.98&y1r=0.06&y2r=0.54&s=4fd10896db5faff3e94921ffc64d148e",
-          "color": "#8a4f7d",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-6.webp&w=300&x1r=0.5&x2r=0.98&y1r=0.54&y2r=0.96&s=9eac695fe4cf336439f9a4d79cb67380",
+          "color": "#6f7b3c",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-e4UYlSBHr0WQkuZ2qTOfm",
+          "item": "Coop bacon i skiver eller i tern*",
+          "detail": "100-150 g",
+          "price": 12,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-6.webp&w=300&x1r=0.03&x2r=0.5&y1r=0.54&y2r=0.96&s=900ce30e4fc994c05525a07327875e10",
+          "color": "#1f6b4f",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-XDgcZVkeYj0h-CgLaSZOx",
+          "item": "Coop sild",
+          "detail": "245-490 g",
+          "price": 17,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-6.webp&w=300&x1r=0.5&x2r=0.98&y1r=0.14&y2r=0.54&s=f06d7aea0fd2b109b0d46c01736269c5",
+          "color": "#d87043",
           "source": "365avisen"
         },
         {
@@ -277,7 +267,17 @@
           "detail": "1.5 kg",
           "price": 10,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-7.webp&w=300&x1r=0.03&x2r=0.5&y1r=0.14&y2r=0.54&s=25ba59b2cb63d67f974bca2b8f8116b5",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-7.webp&w=300&x1r=0.006&x2r=0.516&y1r=0.124&y2r=0.548&s=8285407222ec2f4841edaa5ae50dd29c",
+          "color": "#8a4f7d",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-iZ8hbYaXH8T4aHEeuq3ga",
+          "item": "Karolines Køkken risalamande",
+          "detail": "150 g",
+          "price": 8,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-7.webp&w=300&x1r=0.502&x2r=1&y1r=0.06&y2r=0.548&s=5713b9554cd30907f67ae87c4ff2fe71",
           "color": "#3d719b",
           "source": "365avisen"
         },
@@ -287,7 +287,7 @@
           "detail": "40-45 g",
           "price": 10,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-7.webp&w=300&x1r=0.03&x2r=0.49&y1r=0.54&y2r=0.97&s=a4543756dd91fc03ab9164122a6132cb",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-7.webp&w=300&x1r=0.014&x2r=0.498&y1r=0.58&y2r=0.97&s=94db3e474dbaa7c00a7e8c2d381a534a",
           "color": "#b38b32",
           "source": "365avisen"
         },
@@ -297,28 +297,8 @@
           "detail": "100-130 g",
           "price": 10,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-7.webp&w=300&x1r=0.51&x2r=0.98&y1r=0.54&y2r=0.97&s=5a8fc3264409b90502cdbe9f0462f226",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-7.webp&w=300&x1r=0.494&x2r=0.988&y1r=0.54&y2r=0.962&s=23838aeb7267796651c17b6b951208ec",
           "color": "#6f7b3c",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-JvrtbEUSCXdUKWmGRtx8c",
-          "item": "Glaseret juleskinke",
-          "detail": "1100 g",
-          "price": 69,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-8.webp&w=300&x1r=0.325&x2r=0.655&y1r=0.33&y2r=0.662&s=dd9c29264e4696ab37312363e9073de7",
-          "color": "#1f6b4f",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-0ncMRz5a_kbYIwxeB58pc",
-          "item": "Burger Boost original, smoky twist eller hakket oksekød 8-12%",
-          "detail": "300-400 g",
-          "price": 39,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-8.webp&w=300&x1r=0&x2r=0.965&y1r=0&y2r=0.33&s=51276430d41d722a73582b13b880173d",
-          "color": "#d87043",
           "source": "365avisen"
         },
         {
@@ -328,6 +308,26 @@
           "price": 39,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-8.webp&w=300&x1r=0.655&x2r=0.975&y1r=0.435&y2r=0.662&s=9560f9de3460fad4fdaf7d750ac2906b",
+          "color": "#1f6b4f",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-atkInsEB5vxdGPpSWgE6H",
+          "item": "K-Salat bearnaisesauce",
+          "detail": "325 g",
+          "price": 18,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-8.webp&w=300&x1r=0.02&x2r=0.345&y1r=0.415&y2r=0.662&s=aced51a7623af3524f8a3384567d6034",
+          "color": "#d87043",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-JvrtbEUSCXdUKWmGRtx8c",
+          "item": "Glaseret juleskinke",
+          "detail": "1100 g",
+          "price": 69,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-8.webp&w=300&x1r=0.325&x2r=0.655&y1r=0.33&y2r=0.662&s=dd9c29264e4696ab37312363e9073de7",
           "color": "#8a4f7d",
           "source": "365avisen"
         },
@@ -342,63 +342,23 @@
           "source": "365avisen"
         },
         {
+          "id": "365-0ncMRz5a_kbYIwxeB58pc",
+          "item": "Burger Boost original, smoky twist eller hakket oksekød 8-12%",
+          "detail": "300-400 g",
+          "price": 39,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-8.webp&w=300&x1r=0&x2r=0.965&y1r=0&y2r=0.33&s=51276430d41d722a73582b13b880173d",
+          "color": "#b38b32",
+          "source": "365avisen"
+        },
+        {
           "id": "365-cONSW1_AQ4ZGdY8OnmuNV",
           "item": "Frijsenborg kyllingemarked",
           "detail": "260-700 g",
           "price": 39,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-8.webp&w=300&x1r=0.505&x2r=0.955&y1r=0.665&y2r=0.965&s=ac33f6031aed8a8639201ccea8d05c96",
-          "color": "#b38b32",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-atkInsEB5vxdGPpSWgE6H",
-          "item": "K-Salat bearnaisesauce",
-          "detail": "325 g",
-          "price": 18,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-8.webp&w=300&x1r=0.02&x2r=0.345&y1r=0.415&y2r=0.662&s=aced51a7623af3524f8a3384567d6034",
           "color": "#6f7b3c",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-2oj7Y2y-coa7pBum5se3D",
-          "item": "Julestjerne",
-          "detail": "1 pcs",
-          "price": 49,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-9.webp&w=300&x1r=0.04&x2r=0.96&y1r=0.64&y2r=0.97&s=cfcafdc660618d64179f8577fc9254f1",
-          "color": "#1f6b4f",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-nA4umchF1SQYqJ9G8jvEk",
-          "item": "Coop store Alexander Lucas pærer",
-          "detail": "6 pcs",
-          "price": 24,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-9.webp&w=300&x1r=0.04&x2r=0.34&y1r=0.33&y2r=0.66&s=2c2223617711acb8dbb2198b2804dd66",
-          "color": "#d87043",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-iKggpi43jSSbjpyBkzYb-",
-          "item": "Danske gulerødder fra Lammefjordspakkeriet",
-          "detail": "700 g",
-          "price": 8,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-9.webp&w=300&x1r=0.28&x2r=0.98&y1r=0.08&y2r=0.33&s=b8136d9e0603dd84c6e9ee5e61796b68",
-          "color": "#8a4f7d",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-E9SCPs0fhqPveVoBElgq1",
-          "item": "Danske æbler",
-          "detail": "1.5 kg",
-          "price": 22,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-9.webp&w=300&x1r=0.32&x2r=0.66&y1r=0.33&y2r=0.66&s=d8224fa46af9e05d8a60e19f5b06e9fc",
-          "color": "#3d719b",
           "source": "365avisen"
         },
         {
@@ -407,28 +367,48 @@
           "detail": "1 pcs",
           "price": 11,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-9.webp&w=300&x1r=0.63&x2r=0.98&y1r=0.38&y2r=0.66&s=82ac61fedf8aa309a1c613ec91541c25",
-          "color": "#b38b32",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-9.webp&w=300&x1r=0.622&x2r=0.996&y1r=0.396&y2r=0.66&s=98303134e02cc8457d91e9a21df06a97",
+          "color": "#1f6b4f",
           "source": "365avisen"
         },
         {
-          "id": "365-tklew8cmd2wUWmRHPfaA4",
-          "item": "Økologisk Godmorgen eller Valsølille juice",
-          "detail": "850 ml",
-          "price": 25,
+          "id": "365-iKggpi43jSSbjpyBkzYb-",
+          "item": "Danske gulerødder fra Lammefjordspakkeriet",
+          "detail": "700 g",
+          "price": 8,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-10.webp&w=300&x1r=0.04&x2r=0.49&y1r=0.054&y2r=0.655&s=db6bf3c7b79580b99fad525770f36786",
-          "color": "#6f7b3c",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-9.webp&w=300&x1r=0.264&x2r=0.98&y1r=0.056&y2r=0.33&s=6adae2ae304c2c3afa6b8ee7ebdd1afe",
+          "color": "#d87043",
           "source": "365avisen"
         },
         {
-          "id": "365-vb6qejeTRAF194BJURRYE",
-          "item": "Riberhus eller Castello Aged Havarti",
-          "detail": "400 g",
+          "id": "365-E9SCPs0fhqPveVoBElgq1",
+          "item": "Danske æbler",
+          "detail": "1.5 kg",
+          "price": 22,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-9.webp&w=300&x1r=0.312&x2r=0.676&y1r=0.33&y2r=0.66&s=ae2c65d34cd64d92766b8ab2597c58e4",
+          "color": "#8a4f7d",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-2oj7Y2y-coa7pBum5se3D",
+          "item": "Julestjerne",
+          "detail": "1 pcs",
           "price": 49,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-10.webp&w=300&x1r=0.518&x2r=0.965&y1r=0.054&y2r=0.326&s=188ffffc53c0caf0a8e869698f395276",
-          "color": "#1f6b4f",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-9.webp&w=300&x1r=0.024&x2r=0.96&y1r=0.648&y2r=0.97&s=19e90187077b040850e121791cbf3778",
+          "color": "#3d719b",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-nA4umchF1SQYqJ9G8jvEk",
+          "item": "Coop store Alexander Lucas pærer",
+          "detail": "6 pcs",
+          "price": 24,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-9.webp&w=300&x1r=0.016&x2r=0.348&y1r=0.33&y2r=0.66&s=e0602d1706fb9bbae6f34feba3151296",
+          "color": "#b38b32",
           "source": "365avisen"
         },
         {
@@ -438,7 +418,7 @@
           "price": 15,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-10.webp&w=300&x1r=0.515&x2r=0.965&y1r=0.332&y2r=0.655&s=073567f83cf509f1d7a58d432c560667",
-          "color": "#d87043",
+          "color": "#6f7b3c",
           "source": "365avisen"
         },
         {
@@ -448,7 +428,17 @@
           "price": 15,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-10.webp&w=300&x1r=0.04&x2r=0.49&y1r=0.662&y2r=0.965&s=8054bcff436da20029bfaf32c0ce8368",
-          "color": "#8a4f7d",
+          "color": "#1f6b4f",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-tklew8cmd2wUWmRHPfaA4",
+          "item": "Økologisk Godmorgen eller Valsølille juice",
+          "detail": "850 ml",
+          "price": 25,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-10.webp&w=300&x1r=0.04&x2r=0.49&y1r=0.054&y2r=0.655&s=db6bf3c7b79580b99fad525770f36786",
+          "color": "#d87043",
           "source": "365avisen"
         },
         {
@@ -458,26 +448,36 @@
           "price": 10,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-10.webp&w=300&x1r=0.515&x2r=0.965&y1r=0.662&y2r=0.965&s=73c19c930932cb7df8a027d5e26cc2f9",
+          "color": "#8a4f7d",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-vb6qejeTRAF194BJURRYE",
+          "item": "Riberhus eller Castello Aged Havarti",
+          "detail": "400 g",
+          "price": 49,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-10.webp&w=300&x1r=0.518&x2r=0.965&y1r=0.054&y2r=0.326&s=188ffffc53c0caf0a8e869698f395276",
           "color": "#3d719b",
           "source": "365avisen"
         },
         {
-          "id": "365-pP62eXF3O_OHGtrfdjg73",
-          "item": "Arla laktosefri piskefløde eller hytteost",
-          "detail": "250 ml",
-          "price": 14,
+          "id": "365-Rx7fNHUxKP6Z-Hf6ftMGr",
+          "item": "Cultura drikkeyoghurt eller yoghurt",
+          "detail": "1 pcs",
+          "price": 12,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-11.webp&w=300&x1r=0.53&x2r=0.95&y1r=0.03&y2r=0.33&s=868a0b0cccdad62e4c4f569404a02435",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-11.webp&w=300&x1r=0.51&x2r=0.95&y1r=0.33&y2r=0.66&s=abccf2fdff86cdf107bdef5a6cfc0ba9",
           "color": "#b38b32",
           "source": "365avisen"
         },
         {
-          "id": "365--I2zjzWCN7O1IaYAMgf3p",
-          "item": "Luftig skyr",
-          "detail": "125 g",
-          "price": 8,
+          "id": "365-8wj9GzMGuUryjYjGkoLwZ",
+          "item": "Arla laktosefri mælk",
+          "detail": "1 l",
+          "price": 15,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-11.webp&w=300&x1r=0.54&x2r=0.95&y1r=0.66&y2r=0.97&s=aebc51f3216d916f0289ea28d9600e50",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-11.webp&w=300&x1r=0.04&x2r=0.49&y1r=0.18&y2r=0.66&s=41368c404c1538fd679f6e8a8e580b44",
           "color": "#6f7b3c",
           "source": "365avisen"
         },
@@ -492,43 +492,23 @@
           "source": "365avisen"
         },
         {
-          "id": "365-8wj9GzMGuUryjYjGkoLwZ",
-          "item": "Arla laktosefri mælk",
-          "detail": "1 l",
-          "price": 15,
+          "id": "365-pP62eXF3O_OHGtrfdjg73",
+          "item": "Arla laktosefri piskefløde eller hytteost",
+          "detail": "250 ml",
+          "price": 14,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-11.webp&w=300&x1r=0.04&x2r=0.49&y1r=0.18&y2r=0.66&s=41368c404c1538fd679f6e8a8e580b44",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-11.webp&w=300&x1r=0.53&x2r=0.95&y1r=0.03&y2r=0.33&s=868a0b0cccdad62e4c4f569404a02435",
           "color": "#d87043",
           "source": "365avisen"
         },
         {
-          "id": "365-Rx7fNHUxKP6Z-Hf6ftMGr",
-          "item": "Cultura drikkeyoghurt eller yoghurt",
-          "detail": "1 pcs",
-          "price": 12,
+          "id": "365--I2zjzWCN7O1IaYAMgf3p",
+          "item": "Luftig skyr",
+          "detail": "125 g",
+          "price": 8,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-11.webp&w=300&x1r=0.51&x2r=0.95&y1r=0.33&y2r=0.66&s=abccf2fdff86cdf107bdef5a6cfc0ba9",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-11.webp&w=300&x1r=0.54&x2r=0.95&y1r=0.66&y2r=0.97&s=aebc51f3216d916f0289ea28d9600e50",
           "color": "#8a4f7d",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-4yKX-MNTUhihc44C7XBA1",
-          "item": "Thise økologisk græsk inspireret yoghurt",
-          "detail": "1 kg",
-          "price": 32,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-12.webp&w=300&x1r=0.03&x2r=0.49&y1r=0.42&y2r=0.66&s=58c6987a5285bfb5e74bf2145737e8c3",
-          "color": "#3d719b",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-I2O39LIYwqW5IViurxNcQ",
-          "item": "Thise yoghurt, aktiv yoghurt eller acido",
-          "detail": "1 pcs",
-          "price": 18,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-12.webp&w=300&x1r=0.02&x2r=0.34&y1r=0.66&y2r=0.97&s=99e2d7644d020775e340659969de3d09",
-          "color": "#b38b32",
           "source": "365avisen"
         },
         {
@@ -538,27 +518,7 @@
           "price": 35,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-12.webp&w=300&x1r=0.5&x2r=0.97&y1r=0.41&y2r=0.66&s=d4255edc88171eab1ff42c9d4e19e4ad",
-          "color": "#6f7b3c",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-HzuD8rbpJHiaWY97_I_xg",
-          "item": "Thise økologisk jerseymælk",
-          "detail": "1 l",
-          "price": 14,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-12.webp&w=300&x1r=0.47&x2r=0.97&y1r=0.07&y2r=0.42&s=1e7cb6f7fa7cbb491331343f4f849357",
-          "color": "#1f6b4f",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-pNLjfCUS4aNWRqVsPwonr",
-          "item": "Thise økologisk skiveost",
-          "detail": "180-200 g",
-          "price": 25,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-12.webp&w=300&x1r=0.34&x2r=0.65&y1r=0.66&y2r=0.97&s=d23f612ec4164cfafedb83bb45cf60f2",
-          "color": "#d87043",
+          "color": "#3d719b",
           "source": "365avisen"
         },
         {
@@ -568,6 +528,46 @@
           "price": 49,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-12.webp&w=300&x1r=0.65&x2r=0.97&y1r=0.66&y2r=0.97&s=bdb41be7109f8c36b4c3edc437332807",
+          "color": "#b38b32",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-4yKX-MNTUhihc44C7XBA1",
+          "item": "Thise økologisk græsk inspireret yoghurt",
+          "detail": "1 kg",
+          "price": 32,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-12.webp&w=300&x1r=0.03&x2r=0.49&y1r=0.42&y2r=0.66&s=58c6987a5285bfb5e74bf2145737e8c3",
+          "color": "#6f7b3c",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-pNLjfCUS4aNWRqVsPwonr",
+          "item": "Thise økologisk skiveost",
+          "detail": "180-200 g",
+          "price": 25,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-12.webp&w=300&x1r=0.34&x2r=0.65&y1r=0.66&y2r=0.97&s=d23f612ec4164cfafedb83bb45cf60f2",
+          "color": "#1f6b4f",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-HzuD8rbpJHiaWY97_I_xg",
+          "item": "Thise økologisk jerseymælk",
+          "detail": "1 l",
+          "price": 14,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-12.webp&w=300&x1r=0.47&x2r=0.97&y1r=0.07&y2r=0.42&s=1e7cb6f7fa7cbb491331343f4f849357",
+          "color": "#d87043",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-I2O39LIYwqW5IViurxNcQ",
+          "item": "Thise yoghurt, aktiv yoghurt eller acido",
+          "detail": "1 pcs",
+          "price": 18,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-12.webp&w=300&x1r=0.02&x2r=0.34&y1r=0.66&y2r=0.97&s=99e2d7644d020775e340659969de3d09",
           "color": "#8a4f7d",
           "source": "365avisen"
         },
@@ -607,7 +607,7 @@
           "detail": "485-800 g",
           "price": 20,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-14.webp&w=300&x1r=0.5&x2r=0.98&y1r=0.66&y2r=0.965&s=8c249689f84f8142b95d45f246651dd8",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-14.webp&w=300&x1r=0.492&x2r=0.988&y1r=0.66&y2r=0.965&s=784883c51aaea9f7012ba267f8c68e59",
           "color": "#1f6b4f",
           "source": "365avisen"
         },
@@ -617,7 +617,7 @@
           "detail": "10 pcs",
           "price": 25,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-14.webp&w=300&x1r=0&x2r=0.495&y1r=0.645&y2r=0.965&s=ee92aca1180eee7544e616b11cd8f5ad",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-14.webp&w=300&x1r=0&x2r=0.495&y1r=0.661&y2r=0.965&s=e97441fc9e7f494f9ce9e9b2fd85306e",
           "color": "#d87043",
           "source": "365avisen"
         },
@@ -627,18 +627,8 @@
           "detail": "100 g",
           "price": 20,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-14.webp&w=300&x1r=0&x2r=0.98&y1r=0&y2r=0.337&s=1f9e6cb1ee6a3deed0aeaa8fb6e728b0",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-14.webp&w=300&x1r=0&x2r=0.98&y1r=0&y2r=0.345&s=b727bd4cff3cf525c998046b10005c70",
           "color": "#8a4f7d",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-errhMN1CgSBrPjhQhaKSI",
-          "item": "Coop tærte eller færdigret",
-          "detail": "220-400 g",
-          "price": 15,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-15.webp&w=300&x1r=0.03&x2r=0.5&y1r=0.66&y2r=0.97&s=371428caa337642c145227d3438579bb",
-          "color": "#3d719b",
           "source": "365avisen"
         },
         {
@@ -648,7 +638,7 @@
           "price": 15,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-15.webp&w=300&x1r=0.49&x2r=0.97&y1r=0.32&y2r=0.66&s=4b8dc91150d08f1ff159d90a086a8f17",
-          "color": "#b38b32",
+          "color": "#3d719b",
           "source": "365avisen"
         },
         {
@@ -658,7 +648,7 @@
           "price": 30,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-15.webp&w=300&x1r=0.49&x2r=0.97&y1r=0.65&y2r=0.97&s=7517fc76705575545baac3711a578785",
-          "color": "#6f7b3c",
+          "color": "#b38b32",
           "source": "365avisen"
         },
         {
@@ -668,7 +658,7 @@
           "price": 10,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-15.webp&w=300&x1r=0.02&x2r=0.98&y1r=0.06&y2r=0.33&s=ceaf0dabfdb8e7c6156b01d34c6febbd",
-          "color": "#1f6b4f",
+          "color": "#6f7b3c",
           "source": "365avisen"
         },
         {
@@ -678,17 +668,17 @@
           "price": 29,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-15.webp&w=300&x1r=0.03&x2r=0.49&y1r=0.33&y2r=0.66&s=0137c7750691377173d10c6e7e3a868b",
-          "color": "#d87043",
+          "color": "#1f6b4f",
           "source": "365avisen"
         },
         {
-          "id": "365-oIKmoYrhU23MfIPSc6uGh",
-          "item": "Änglamark økologisk chokolade",
-          "detail": "100 g",
-          "price": 25,
+          "id": "365-errhMN1CgSBrPjhQhaKSI",
+          "item": "Coop tærte eller færdigret",
+          "detail": "220-400 g",
+          "price": 15,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-16.webp&w=300&x1r=0.04&x2r=0.97&y1r=0.02&y2r=0.33&s=cf7db6528685114af4e04ca5c1376013",
-          "color": "#8a4f7d",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-15.webp&w=300&x1r=0.03&x2r=0.5&y1r=0.66&y2r=0.97&s=371428caa337642c145227d3438579bb",
+          "color": "#d87043",
           "source": "365avisen"
         },
         {
@@ -698,7 +688,7 @@
           "price": 39,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-16.webp&w=300&x1r=0.51&x2r=0.97&y1r=0.32&y2r=0.66&s=614c03b339776ac01580cd4457d0b198",
-          "color": "#3d719b",
+          "color": "#8a4f7d",
           "source": "365avisen"
         },
         {
@@ -707,7 +697,17 @@
           "detail": "200 g",
           "price": 30,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-16.webp&w=300&x1r=0.59&x2r=0.98&y1r=0.65&y2r=0.98&s=3ece87ef6670dd963627767a7498b8e2",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-16.webp&w=300&x1r=0.574&x2r=0.98&y1r=0.658&y2r=1&s=59508de3f1f9f013b5884c4f8030e1f4",
+          "color": "#3d719b",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-Gh9tRJjptA8lx6Xd6GeMH",
+          "item": "Økolandet økologisk revet ost",
+          "detail": "140 g",
+          "price": 15,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-16.webp&w=300&x1r=0.03&x2r=0.49&y1r=0.33&y2r=0.66&s=63c397807f8de6d6c4ddb8e6cdc2acb2",
           "color": "#b38b32",
           "source": "365avisen"
         },
@@ -722,43 +722,13 @@
           "source": "365avisen"
         },
         {
-          "id": "365-Gh9tRJjptA8lx6Xd6GeMH",
-          "item": "Økolandet økologisk revet ost",
-          "detail": "140 g",
-          "price": 15,
+          "id": "365-oIKmoYrhU23MfIPSc6uGh",
+          "item": "Änglamark økologisk chokolade",
+          "detail": "100 g",
+          "price": 25,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-16.webp&w=300&x1r=0.03&x2r=0.49&y1r=0.33&y2r=0.66&s=63c397807f8de6d6c4ddb8e6cdc2acb2",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-16.webp&w=300&x1r=0.04&x2r=0.97&y1r=0.02&y2r=0.33&s=cf7db6528685114af4e04ca5c1376013",
           "color": "#1f6b4f",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-irzCvtoqJz2gSFKoXVsoG",
-          "item": "Dolmio pastasauce",
-          "detail": "440-470 g",
-          "price": 18,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-17.webp&w=300&x1r=0.51&x2r=0.97&y1r=0.66&y2r=0.96&s=755d845343308b3a4b85f57ced4c153e",
-          "color": "#d87043",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-Izzlnu_82NB7viipcVlOK",
-          "item": "Peka brunede kartofler eller Coop flødekartofler",
-          "detail": "700 g",
-          "price": 18,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-17.webp&w=300&x1r=0.03&x2r=0.49&y1r=0.66&y2r=0.96&s=5266b04fd59a0a9907416a7c8d464b50",
-          "color": "#8a4f7d",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-xmInOxqfHWiCHH_oN6wr0",
-          "item": "Super Kræs dressing eller kebabbrød",
-          "detail": "1 pcs",
-          "price": 20,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-17.webp&w=300&x1r=0.51&x2r=0.97&y1r=0.33&y2r=0.66&s=e5220ba3fa354a83d6b6986489739692",
-          "color": "#3d719b",
           "source": "365avisen"
         },
         {
@@ -767,8 +737,28 @@
           "detail": "570-605 g",
           "price": 35,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-17.webp&w=300&x1r=0.04&x2r=0.96&y1r=0.01&y2r=0.35&s=c59f48be56ac1f0f62c54762c2c4fb03",
-          "color": "#b38b32",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-17.webp&w=300&x1r=0.024&x2r=1&y1r=0.002&y2r=0.35&s=c37125605a04578eb0f36441d5df6ef8",
+          "color": "#d87043",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-xmInOxqfHWiCHH_oN6wr0",
+          "item": "Super Kræs dressing eller kebabbrød",
+          "detail": "1 pcs",
+          "price": 20,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-17.webp&w=300&x1r=0.494&x2r=0.97&y1r=0.33&y2r=0.668&s=b73845a4714ade8f3575d4727e1a414e",
+          "color": "#8a4f7d",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-irzCvtoqJz2gSFKoXVsoG",
+          "item": "Dolmio pastasauce",
+          "detail": "440-470 g",
+          "price": 18,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-17.webp&w=300&x1r=0.502&x2r=0.97&y1r=0.66&y2r=0.96&s=4e10bbcdbac777758c78d525e23fb609",
+          "color": "#3d719b",
           "source": "365avisen"
         },
         {
@@ -777,27 +767,37 @@
           "detail": "275 g",
           "price": 32,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-17.webp&w=300&x1r=0.03&x2r=0.49&y1r=0.38&y2r=0.66&s=52086c731e555eafc657311f3829ecbe",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-17.webp&w=300&x1r=0.022&x2r=0.498&y1r=0.38&y2r=0.66&s=b4b0d2ce0cb4923d4cba8a4c1f2b3441",
+          "color": "#b38b32",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-Izzlnu_82NB7viipcVlOK",
+          "item": "Peka brunede kartofler eller Coop flødekartofler",
+          "detail": "700 g",
+          "price": 18,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-17.webp&w=300&x1r=0.014&x2r=0.498&y1r=0.668&y2r=0.96&s=bdf790243463ba8555faa187105d5f48",
           "color": "#6f7b3c",
           "source": "365avisen"
         },
         {
-          "id": "365-H_gAC118j4_OmaLGXYPLR",
-          "item": "Irma tørsaltet bacon",
-          "detail": "300 g",
-          "price": 42,
+          "id": "365-h2OtAfjUJWsvGBLiH33aI",
+          "item": "Irma frisk pappardelle eller tagliolini",
+          "detail": "250 g",
+          "price": 15,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-18.webp&w=300&x1r=0.34&x2r=0.65&y1r=0.59&y2r=0.96&s=415c0e8ba5e6546bf65fed7636ec48c6",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-18.webp&w=300&x1r=0.64&x2r=0.978&y1r=0.578&y2r=0.968&s=3d746817552434b93fdc482166caf01a",
           "color": "#1f6b4f",
           "source": "365avisen"
         },
         {
-          "id": "365-ROvFv_ooQPMuHYT3FwqgE",
-          "item": "Irma oliven",
-          "detail": "70 g",
-          "price": 10,
+          "id": "365-cgLQkKdCPFmsbZNpkjbZP",
+          "item": "Irma pitabrød",
+          "detail": "440 g",
+          "price": 18,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-18.webp&w=300&x1r=0.03&x2r=0.48&y1r=0.15&y2r=0.58&s=ef97c1cd44c3ed0e96094a603e890491",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-18.webp&w=300&x1r=0.432&x2r=0.97&y1r=0.23&y2r=0.588&s=b478558f4fddcdcafb6882b7046576d8",
           "color": "#d87043",
           "source": "365avisen"
         },
@@ -807,48 +807,38 @@
           "detail": "400 g",
           "price": 29,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-18.webp&w=300&x1r=0.03&x2r=0.35&y1r=0.58&y2r=0.96&s=88126fb939137e909bf0df954879aaba",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-18.webp&w=300&x1r=0.022&x2r=0.358&y1r=0.58&y2r=0.96&s=124a7982da9aec0e1f9231dc99cffb13",
           "color": "#8a4f7d",
           "source": "365avisen"
         },
         {
-          "id": "365-h2OtAfjUJWsvGBLiH33aI",
-          "item": "Irma frisk pappardelle eller tagliolini",
-          "detail": "250 g",
-          "price": 15,
+          "id": "365-H_gAC118j4_OmaLGXYPLR",
+          "item": "Irma tørsaltet bacon",
+          "detail": "300 g",
+          "price": 42,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-18.webp&w=300&x1r=0.64&x2r=0.97&y1r=0.57&y2r=0.96&s=a51478ad8eb9433ffa523ab3de8d8cb5",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-18.webp&w=300&x1r=0.332&x2r=0.658&y1r=0.59&y2r=0.96&s=e0b0c490d5f5458d0330314c94dd5d7d",
           "color": "#3d719b",
           "source": "365avisen"
         },
         {
-          "id": "365-cgLQkKdCPFmsbZNpkjbZP",
-          "item": "Irma pitabrød",
-          "detail": "440 g",
-          "price": 18,
+          "id": "365-ROvFv_ooQPMuHYT3FwqgE",
+          "item": "Irma oliven",
+          "detail": "70 g",
+          "price": 10,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-18.webp&w=300&x1r=0.44&x2r=0.97&y1r=0.23&y2r=0.58&s=c9b8f44891a7498c03d20a59a1bc5ff8",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-18.webp&w=300&x1r=0.006&x2r=0.512&y1r=0.15&y2r=0.58&s=bf93a13365924071a9f4f27601ef4f07",
           "color": "#b38b32",
           "source": "365avisen"
         },
         {
-          "id": "365-HpTvz6X-HY9h5iuAf2MJg",
-          "item": "Irma økologisk marmelade",
-          "detail": "375 g",
-          "price": 39,
+          "id": "365-jUS6gIkmf1uPxftQx2sCP",
+          "item": "Irma knækbrød",
+          "detail": "190-220 g",
+          "price": 22,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-19.webp&w=300&x1r=0.04&x2r=0.49&y1r=0.34&y2r=0.58&s=fe47900fea2af72d5c678686a0cd6c06",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-19.webp&w=300&x1r=0.032&x2r=0.43&y1r=0.56&y2r=0.96&s=14bd941fadcfae707d31fb87c4f01354",
           "color": "#6f7b3c",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-_b0nKXlQFCkldA3bAztkk",
-          "item": "Irma Manchego eller Queso Iberico Reserva",
-          "detail": "150-200 g",
-          "price": 35,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-19.webp&w=300&x1r=0.51&x2r=0.96&y1r=0.34&y2r=0.58&s=6adc036f5179b3e74214f05f209774d2",
-          "color": "#1f6b4f",
           "source": "365avisen"
         },
         {
@@ -857,7 +847,17 @@
           "detail": "128 g",
           "price": 29,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-19.webp&w=300&x1r=0.45&x2r=0.88&y1r=0.58&y2r=0.96&s=b13c76fe32d288fd83039e91a833cb66",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-19.webp&w=300&x1r=0.442&x2r=0.888&y1r=0.596&y2r=0.968&s=b95de7e0135f8e5d23d677de0d256f70",
+          "color": "#1f6b4f",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-_b0nKXlQFCkldA3bAztkk",
+          "item": "Irma Manchego eller Queso Iberico Reserva",
+          "detail": "150-200 g",
+          "price": 35,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-19.webp&w=300&x1r=0.502&x2r=0.976&y1r=0.34&y2r=0.58&s=f46da8d020c919d7c90efa8eeb8e31ac",
           "color": "#d87043",
           "source": "365avisen"
         },
@@ -867,17 +867,17 @@
           "detail": "100 g",
           "price": 42,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-19.webp&w=300&x1r=0.04&x2r=0.99&y1r=0.01&y2r=0.35&s=fad1585204acf16447f1b3ef2a012b69",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-19.webp&w=300&x1r=0.016&x2r=0.99&y1r=0.002&y2r=0.35&s=74c0439e82b16cb26879a29b1360d3f8",
           "color": "#8a4f7d",
           "source": "365avisen"
         },
         {
-          "id": "365-jUS6gIkmf1uPxftQx2sCP",
-          "item": "Irma knækbrød",
-          "detail": "190-220 g",
-          "price": 22,
+          "id": "365-HpTvz6X-HY9h5iuAf2MJg",
+          "item": "Irma økologisk marmelade",
+          "detail": "375 g",
+          "price": 39,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-19.webp&w=300&x1r=0.04&x2r=0.43&y1r=0.56&y2r=0.96&s=1a3ef77cc7a13e34d2a1967824ca576e",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-19.webp&w=300&x1r=0.024&x2r=0.498&y1r=0.34&y2r=0.58&s=7936f7c931d9d60849d13d454907a6d9",
           "color": "#3d719b",
           "source": "365avisen"
         },
@@ -887,7 +887,7 @@
           "detail": "1 pcs",
           "price": 25,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-20.webp&w=300&x1r=0.08&x2r=0.98&y1r=0.19&y2r=0.98&s=a020d649c58fce3ce8972114cec80dd1",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-20.webp&w=300&x1r=0&x2r=0.996&y1r=0.182&y2r=0.988&s=74253c57528d86ba458dba860cdace9a",
           "color": "#b38b32",
           "source": "365avisen"
         },
@@ -902,43 +902,23 @@
           "source": "365avisen"
         },
         {
-          "id": "365-zgQLIOrgWOPXHdmYTy-LS",
-          "item": "Heinz eller Kraft mayonnaise",
-          "detail": "1 pcs",
-          "price": 15,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-22.webp&w=300&x1r=0.345&x2r=0.655&y1r=0.335&y2r=0.66&s=b22e04f15cf95c3ab739bfa0350cd1e1",
-          "color": "#1f6b4f",
-          "source": "365avisen"
-        },
-        {
           "id": "365-Pb6kuus140bGYJiwBrW9t",
           "item": "Glyngøre tun",
           "detail": "105 g",
           "price": 10,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-22.webp&w=300&x1r=0.045&x2r=0.965&y1r=0.067&y2r=0.33&s=3501619fe52a2592915545f661a2c057",
-          "color": "#d87043",
+          "color": "#1f6b4f",
           "source": "365avisen"
         },
         {
-          "id": "365-4_-I7hL7uByFoq6a-QxWB",
-          "item": "Valsemøllen hvedemel",
-          "detail": "2000 g",
-          "price": 12,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-22.webp&w=300&x1r=0.04&x2r=0.345&y1r=0.662&y2r=0.965&s=9ec4b9823565c6dd81a1a2ad4f8814c5",
-          "color": "#8a4f7d",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-ZCKw4LFvc8nMGu1sGBwCs",
-          "item": "Coop svesker",
-          "detail": "250 g",
+          "id": "365-zgQLIOrgWOPXHdmYTy-LS",
+          "item": "Heinz eller Kraft mayonnaise",
+          "detail": "1 pcs",
           "price": 15,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-22.webp&w=300&x1r=0.345&x2r=0.655&y1r=0.662&y2r=0.965&s=621c94fc726e2cb9b928c89e737ede51",
-          "color": "#3d719b",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-22.webp&w=300&x1r=0.345&x2r=0.655&y1r=0.335&y2r=0.66&s=b22e04f15cf95c3ab739bfa0350cd1e1",
+          "color": "#d87043",
           "source": "365avisen"
         },
         {
@@ -948,6 +928,26 @@
           "price": 10,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-22.webp&w=300&x1r=0.655&x2r=0.965&y1r=0.335&y2r=0.66&s=7690e31cf135a4e44865dcc274a827ed",
+          "color": "#8a4f7d",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-4_-I7hL7uByFoq6a-QxWB",
+          "item": "Valsemøllen hvedemel",
+          "detail": "2000 g",
+          "price": 12,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-22.webp&w=300&x1r=0.04&x2r=0.345&y1r=0.662&y2r=0.965&s=9ec4b9823565c6dd81a1a2ad4f8814c5",
+          "color": "#3d719b",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-ZCKw4LFvc8nMGu1sGBwCs",
+          "item": "Coop svesker",
+          "detail": "250 g",
+          "price": 15,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-22.webp&w=300&x1r=0.345&x2r=0.655&y1r=0.662&y2r=0.965&s=621c94fc726e2cb9b928c89e737ede51",
           "color": "#b38b32",
           "source": "365avisen"
         },
@@ -967,7 +967,7 @@
           "detail": "175-300 g",
           "price": 20,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-23.webp&w=300&x1r=0.65&x2r=0.965&y1r=0.33&y2r=0.655&s=10dce06c1d2929aafca6d3e1c18a5876",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-23.webp&w=300&x1r=0.642&x2r=0.973&y1r=0.322&y2r=0.655&s=2160ebfb4e4ef8a68d64ace8d9d7b0ab",
           "color": "#1f6b4f",
           "source": "365avisen"
         },
@@ -977,7 +977,7 @@
           "detail": "350-425 g",
           "price": 25,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-23.webp&w=300&x1r=0.51&x2r=0.965&y1r=0.66&y2r=0.965&s=94af65b369a8d37b1825cfcbd04214f4",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-23.webp&w=300&x1r=0.51&x2r=0.973&y1r=0.66&y2r=0.965&s=f2444e9f271a986b830671a05c4b0283",
           "color": "#d87043",
           "source": "365avisen"
         },
@@ -987,18 +987,8 @@
           "detail": "324 g",
           "price": 50,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-23.webp&w=300&x1r=0.035&x2r=0.49&y1r=0.66&y2r=0.965&s=547003c935b3d0eefa348817d4ba6b3b",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-23.webp&w=300&x1r=0.019&x2r=0.498&y1r=0.66&y2r=0.965&s=fdc0c207430912c53a2d5c21de176057",
           "color": "#8a4f7d",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-jmRS23dQNFwq0Dj07ZHWv",
-          "item": "Corny Big müslibar",
-          "detail": "40-50 g",
-          "price": 6,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-23.webp&w=300&x1r=0.34&x2r=0.65&y1r=0.33&y2r=0.655&s=176ba28065b4030583d9a28473eb6fa4",
-          "color": "#3d719b",
           "source": "365avisen"
         },
         {
@@ -1007,8 +997,8 @@
           "detail": "325-375 g",
           "price": 35,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-23.webp&w=300&x1r=0.035&x2r=0.345&y1r=0.33&y2r=0.655&s=08b1c85654f3e7caa57d2cc92c1b606e",
-          "color": "#b38b32",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-23.webp&w=300&x1r=0.027&x2r=0.345&y1r=0.322&y2r=0.655&s=490e8f60d9d1472b425a806a460d816f",
+          "color": "#3d719b",
           "source": "365avisen"
         },
         {
@@ -1017,28 +1007,18 @@
           "detail": "350 g",
           "price": 18,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-23.webp&w=300&x1r=0.04&x2r=0.88&y1r=0.015&y2r=0.33&s=87b09d4c404f456d8be7f9260fdc6d8a",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-23.webp&w=300&x1r=0.008&x2r=0.88&y1r=0.007&y2r=0.338&s=c5c432e6acb33404cc6d95bdd13d5deb",
+          "color": "#b38b32",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-jmRS23dQNFwq0Dj07ZHWv",
+          "item": "Corny Big müslibar",
+          "detail": "40-50 g",
+          "price": 6,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-23.webp&w=300&x1r=0.332&x2r=0.658&y1r=0.322&y2r=0.655&s=c5fca42335d5b90a2ca72e6a637aae2f",
           "color": "#6f7b3c",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-LFGT6V1d6IS6oGul44w9v",
-          "item": "Toms snebolde*",
-          "detail": "124 g",
-          "price": 15,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.65&x2r=0.98&y1r=0.66&y2r=0.97&s=8a1029357ec0867d36d6f5bf999379ea",
-          "color": "#1f6b4f",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-63YVxk6qRSF2jPdt-129V",
-          "item": "Nordthy slikpose*",
-          "detail": "170 g",
-          "price": 20,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.03&x2r=0.34&y1r=0.66&y2r=0.97&s=79345d2e941c79cae2dc10acbf2ede9b",
-          "color": "#d87043",
           "source": "365avisen"
         },
         {
@@ -1048,16 +1028,36 @@
           "price": 30,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.66&x2r=0.98&y1r=0.33&y2r=0.66&s=e0c25c8c63777c37467394247f374ec5",
+          "color": "#1f6b4f",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-oW24hfo_76WynyE-WKO0n",
+          "item": "Toffifee, Werthers eller Riesen*",
+          "detail": "125-135 g",
+          "price": 20,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.004&x2r=0.988&y1r=0&y2r=0.33&s=d9f7548b705aeaaef7e74949834c4129",
+          "color": "#d87043",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-63YVxk6qRSF2jPdt-129V",
+          "item": "Nordthy slikpose*",
+          "detail": "170 g",
+          "price": 20,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.022&x2r=0.348&y1r=0.66&y2r=0.97&s=d525b2976f7f9240e790d53e761e382c",
           "color": "#8a4f7d",
           "source": "365avisen"
         },
         {
-          "id": "365-N_h5HF0i2UWATJG1ez7c5",
-          "item": "Kims chips eller nødder",
-          "detail": "128-160 g",
-          "price": 16,
+          "id": "365-LFGT6V1d6IS6oGul44w9v",
+          "item": "Toms snebolde*",
+          "detail": "124 g",
+          "price": 15,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.03&x2r=0.35&y1r=0.33&y2r=0.66&s=849fd84a83f7d53eb3f425a4d03a9edb",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.658&x2r=0.98&y1r=0.66&y2r=0.97&s=82885eda0b9e33c79439992ce9a3738a",
           "color": "#3d719b",
           "source": "365avisen"
         },
@@ -1067,18 +1067,8 @@
           "detail": "200-275 g",
           "price": 12,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.34&x2r=0.65&y1r=0.66&y2r=0.97&s=f8aa5df48bc99f51273c5c648fda0159",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.34&x2r=0.666&y1r=0.66&y2r=0.97&s=f6b9d4de9c971d049247dcb6df6f5262",
           "color": "#b38b32",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-oW24hfo_76WynyE-WKO0n",
-          "item": "Toffifee, Werthers eller Riesen*",
-          "detail": "125-135 g",
-          "price": 20,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.02&x2r=0.98&y1r=0.01&y2r=0.33&s=e4fc7eee2d651a339a4aa0622c0b23e2",
-          "color": "#6f7b3c",
           "source": "365avisen"
         },
         {
@@ -1087,28 +1077,18 @@
           "detail": "230 g",
           "price": 10,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.34&x2r=0.66&y1r=0.33&y2r=0.66&s=bcee85014b0e15f100859bd0ef93ef9c",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.34&x2r=0.676&y1r=0.338&y2r=0.66&s=2ced8a9e9c53a9632b12f569cfcc3e16",
+          "color": "#6f7b3c",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-N_h5HF0i2UWATJG1ez7c5",
+          "item": "Kims chips eller nødder",
+          "detail": "128-160 g",
+          "price": 16,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-24.webp&w=300&x1r=0.03&x2r=0.35&y1r=0.33&y2r=0.66&s=849fd84a83f7d53eb3f425a4d03a9edb",
           "color": "#1f6b4f",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-N6aD_LjgNNp-4b6Rou10P",
-          "item": "Xtra! skraldeposer",
-          "detail": "1 pcs",
-          "price": 6,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-25.webp&w=300&x1r=0.52&x2r=0.97&y1r=0.66&y2r=0.96&s=05e9e1f729528e2b6fc064a17aca59d6",
-          "color": "#d87043",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-AAFr07nIlrrnvdNXogPrk",
-          "item": "Xtra! müsli eller granola",
-          "detail": "500-1000 g",
-          "price": 20,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-25.webp&w=300&x1r=0.03&x2r=0.49&y1r=0.66&y2r=0.96&s=5693f578372052b76015b6e50fdce7d7",
-          "color": "#8a4f7d",
           "source": "365avisen"
         },
         {
@@ -1117,18 +1097,28 @@
           "detail": "1 l",
           "price": 7,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-25.webp&w=300&x1r=0.51&x2r=0.97&y1r=0.33&y2r=0.66&s=03d1dc37f19077142304671f35931212",
-          "color": "#3d719b",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-25.webp&w=300&x1r=0.502&x2r=0.97&y1r=0.33&y2r=0.66&s=ed17151e8f137b007eb2a11d3798ad0d",
+          "color": "#d87043",
           "source": "365avisen"
         },
         {
-          "id": "365-DskE8dqvirUEz6nz7Dl2E",
-          "item": "Xtra! frikadeller",
-          "detail": "200-250 g",
-          "price": 15,
+          "id": "365-N6aD_LjgNNp-4b6Rou10P",
+          "item": "Xtra! skraldeposer",
+          "detail": "1 pcs",
+          "price": 6,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-25.webp&w=300&x1r=0.31&x2r=0.96&y1r=0.02&y2r=0.33&s=11e757e51b89cdadce7b49df8ef76a16",
-          "color": "#b38b32",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-25.webp&w=300&x1r=0.512&x2r=0.97&y1r=0.66&y2r=0.968&s=c5b9eb815e7721ff3ac8d724f25560e2",
+          "color": "#8a4f7d",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-AAFr07nIlrrnvdNXogPrk",
+          "item": "Xtra! müsli eller granola",
+          "detail": "500-1000 g",
+          "price": 20,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-25.webp&w=300&x1r=0.022&x2r=0.498&y1r=0.66&y2r=0.968&s=0ce4aeffba25a5e209bf119459bdf87b",
+          "color": "#3d719b",
           "source": "365avisen"
         },
         {
@@ -1138,16 +1128,26 @@
           "price": 5,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-25.webp&w=300&x1r=0.02&x2r=0.5&y1r=0.34&y2r=0.66&s=e8473390cc3177bceb3feb174f3b6b59",
+          "color": "#b38b32",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-DskE8dqvirUEz6nz7Dl2E",
+          "item": "Xtra! frikadeller",
+          "detail": "200-250 g",
+          "price": 15,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-25.webp&w=300&x1r=0.31&x2r=0.976&y1r=0.012&y2r=0.338&s=8448ae3e8d5fc24163c09553843785e7",
           "color": "#6f7b3c",
           "source": "365avisen"
         },
         {
-          "id": "365-28eSzTybIZfgah-qwWRw7",
-          "item": "Monster Energy",
-          "detail": "50 cl",
-          "price": 14,
+          "id": "365-CNKsxIO00cYfd2-zuxNVw",
+          "item": "State eller Powerade",
+          "detail": "40-50 cl",
+          "price": 10,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-26.webp&w=300&x1r=0.03&x2r=0.98&y1r=0.01&y2r=0.33&s=35ed9803ff1a042ec86c74e0b993ee0d",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-26.webp&w=300&x1r=0.66&x2r=0.98&y1r=0.32&y2r=0.66&s=b652246c10e8515082c24c6a0def9f11",
           "color": "#1f6b4f",
           "source": "365avisen"
         },
@@ -1162,12 +1162,12 @@
           "source": "365avisen"
         },
         {
-          "id": "365-2svwfeaF3gPk1ndJlgke-",
-          "item": "X-RAY",
-          "detail": "50 cl",
-          "price": 5,
+          "id": "365-hwt1R8HGNwaSTB2e0USXL",
+          "item": "Coca-Cola eller Fanta",
+          "detail": "150 cl",
+          "price": 17,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-26.webp&w=300&x1r=0.03&x2r=0.35&y1r=0.32&y2r=0.66&s=9217cde13aac3cc3455fc90db3eaf187",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-26.webp&w=300&x1r=0.03&x2r=0.5&y1r=0.65&y2r=0.97&s=6c2131c819139650816377bac39e92fa",
           "color": "#8a4f7d",
           "source": "365avisen"
         },
@@ -1182,43 +1182,23 @@
           "source": "365avisen"
         },
         {
-          "id": "365-CNKsxIO00cYfd2-zuxNVw",
-          "item": "State eller Powerade",
-          "detail": "40-50 cl",
-          "price": 10,
+          "id": "365-28eSzTybIZfgah-qwWRw7",
+          "item": "Monster Energy",
+          "detail": "50 cl",
+          "price": 14,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-26.webp&w=300&x1r=0.66&x2r=0.98&y1r=0.32&y2r=0.66&s=b652246c10e8515082c24c6a0def9f11",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-26.webp&w=300&x1r=0.03&x2r=0.98&y1r=0.01&y2r=0.33&s=35ed9803ff1a042ec86c74e0b993ee0d",
           "color": "#b38b32",
           "source": "365avisen"
         },
         {
-          "id": "365-hwt1R8HGNwaSTB2e0USXL",
-          "item": "Coca-Cola eller Fanta",
-          "detail": "150 cl",
-          "price": 17,
+          "id": "365-2svwfeaF3gPk1ndJlgke-",
+          "item": "X-RAY",
+          "detail": "50 cl",
+          "price": 5,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-26.webp&w=300&x1r=0.03&x2r=0.5&y1r=0.65&y2r=0.97&s=6c2131c819139650816377bac39e92fa",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-26.webp&w=300&x1r=0.03&x2r=0.35&y1r=0.32&y2r=0.66&s=9217cde13aac3cc3455fc90db3eaf187",
           "color": "#6f7b3c",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-Olm7n7eFuX0nk4LXdGCca",
-          "item": "Heineken eller Royal øl*",
-          "detail": "33 cl",
-          "price": 69,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-27.webp&w=300&x1r=0.038&x2r=0.965&y1r=0.016&y2r=0.342&s=99ed8e5eed68a7036c3faffc19511e85",
-          "color": "#1f6b4f",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-qAQcDJ_6FT9RzAtGO9HRU",
-          "item": "Tuborg øl*",
-          "detail": "33 cl",
-          "price": 38,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-27.webp&w=300&x1r=0.505&x2r=0.965&y1r=0.355&y2r=0.66&s=f8c473a6b56ee2c84e7bc6b53adc0cde",
-          "color": "#d87043",
           "source": "365avisen"
         },
         {
@@ -1228,7 +1208,37 @@
           "price": 10,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-27.webp&w=300&x1r=0.035&x2r=0.495&y1r=0.355&y2r=0.66&s=2c9ca81f27efed717336c45f8b7420b4",
+          "color": "#1f6b4f",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-dLI4l5LTQzUvIO6De83Jo",
+          "item": "The Flag eller Paris Seduction i boks",
+          "detail": "3 l",
+          "price": 99,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-27.webp&w=300&x1r=0.019&x2r=0.495&y1r=0.648&y2r=0.964&s=69aaa5d73ebb695c778e0507aa55a54b",
+          "color": "#d87043",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-Olm7n7eFuX0nk4LXdGCca",
+          "item": "Heineken eller Royal øl*",
+          "detail": "33 cl",
+          "price": 69,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-27.webp&w=300&x1r=0.03&x2r=0.981&y1r=0.008&y2r=0.35&s=475107d388296c96572b45f297a5fb98",
           "color": "#8a4f7d",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-qAQcDJ_6FT9RzAtGO9HRU",
+          "item": "Tuborg øl*",
+          "detail": "33 cl",
+          "price": 38,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-27.webp&w=300&x1r=0.497&x2r=0.973&y1r=0.355&y2r=0.66&s=16485dce2f86dbda390cef313132f091",
+          "color": "#3d719b",
           "source": "365avisen"
         },
         {
@@ -1238,47 +1248,7 @@
           "price": 119,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-27.webp&w=300&x1r=0.505&x2r=0.965&y1r=0.655&y2r=0.964&s=58b1d98ca0dea9964f1824b849d3451f",
-          "color": "#3d719b",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-dLI4l5LTQzUvIO6De83Jo",
-          "item": "The Flag eller Paris Seduction i boks",
-          "detail": "3 l",
-          "price": 99,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-27.webp&w=300&x1r=0.035&x2r=0.495&y1r=0.648&y2r=0.964&s=a48b343be3ed7c4a9da01fece8e9c739",
           "color": "#b38b32",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-YE92a7dKPpye_S2SFfH-L",
-          "item": "Royal Club eller Shaker",
-          "detail": "27.5-33 cl",
-          "price": 13,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-28.webp&w=300&x1r=0.5&x2r=0.98&y1r=0.66&y2r=0.97&s=d521b2a3ed823f98ff26da30077666e4",
-          "color": "#6f7b3c",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-3NW1xeE86vtiMZ3aNDWlG",
-          "item": "Chester Falls Zinfandel eller Southbank Sauvignon Blanc",
-          "detail": "75 cl",
-          "price": 50,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-28.webp&w=300&x1r=0.02&x2r=0.5&y1r=0.34&y2r=0.66&s=d093f4d98eea50ce420eadf9f1012bda",
-          "color": "#1f6b4f",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-qolPKWABC3zNHzqpBS6Jo",
-          "item": "Corona, Leffe, Peroni eller Singha øl",
-          "detail": "33 cl",
-          "price": 12,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-28.webp&w=300&x1r=0.02&x2r=0.49&y1r=0.66&y2r=0.97&s=8e94241eb88fd0e9aa90c062b07560d6",
-          "color": "#d87043",
           "source": "365avisen"
         },
         {
@@ -1288,6 +1258,36 @@
           "price": 59,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-28.webp&w=300&x1r=0.02&x2r=0.98&y1r=0.01&y2r=0.33&s=c7715e570a278cd01b3dff9477bd94db",
+          "color": "#6f7b3c",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-YE92a7dKPpye_S2SFfH-L",
+          "item": "Royal Club eller Shaker",
+          "detail": "27.5-33 cl",
+          "price": 13,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-28.webp&w=300&x1r=0.5&x2r=0.98&y1r=0.66&y2r=0.97&s=d521b2a3ed823f98ff26da30077666e4",
+          "color": "#1f6b4f",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-3NW1xeE86vtiMZ3aNDWlG",
+          "item": "Chester Falls Zinfandel eller Southbank Sauvignon Blanc",
+          "detail": "75 cl",
+          "price": 50,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-28.webp&w=300&x1r=0.02&x2r=0.5&y1r=0.34&y2r=0.66&s=d093f4d98eea50ce420eadf9f1012bda",
+          "color": "#d87043",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-qolPKWABC3zNHzqpBS6Jo",
+          "item": "Corona, Leffe, Peroni eller Singha øl",
+          "detail": "1 pcs",
+          "price": 12,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-28.webp&w=300&x1r=0.02&x2r=0.49&y1r=0.66&y2r=0.97&s=8e94241eb88fd0e9aa90c062b07560d6",
           "color": "#8a4f7d",
           "source": "365avisen"
         },
@@ -1302,22 +1302,22 @@
           "source": "365avisen"
         },
         {
+          "id": "365-emdGgOs-ZgaivGrmlThXc",
+          "item": "Dame- eller herreskindhandsker",
+          "detail": "1 pcs",
+          "price": 69,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-29.webp&w=300&x1r=0.038&x2r=0.345&y1r=0.665&y2r=0.965&s=520978952ecb25e007436d91a04e14c8",
+          "color": "#b38b32",
+          "source": "365avisen"
+        },
+        {
           "id": "365-TNK6XTxN1TUCDW4y-GRzu",
           "item": "Dame eller herre fleecejakke",
           "detail": "1 pcs",
           "price": 79,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-29.webp&w=300&x1r=0.04&x2r=0.345&y1r=0.334&y2r=0.658&s=8a9e80afcdfc505c35abc4947cbc7538",
-          "color": "#b38b32",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-H-ZCydNImYHqZJyPoXSzw",
-          "item": "Årskalendere 2027",
-          "detail": "1 pcs",
-          "price": 15,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-29.webp&w=300&x1r=0.345&x2r=0.655&y1r=0.665&y2r=0.965&s=4fc80c44b8dcfb86bf7875a6360dc686",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-29.webp&w=300&x1r=0.032&x2r=0.353&y1r=0.334&y2r=0.658&s=86ec8c767559a843dd2ce7c43711afdd",
           "color": "#6f7b3c",
           "source": "365avisen"
         },
@@ -1327,28 +1327,8 @@
           "detail": "1 pcs",
           "price": 29,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-29.webp&w=300&x1r=0.345&x2r=0.652&y1r=0.334&y2r=0.658&s=cb43c1981799feb1e35cc22c6007d856",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-29.webp&w=300&x1r=0.345&x2r=0.66&y1r=0.334&y2r=0.658&s=989341293392f15d9bcc9149568e9a6d",
           "color": "#1f6b4f",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-ckoL3SkIYStxOA5z75Ou4",
-          "item": "Garnmarked",
-          "detail": "1 pcs",
-          "price": 10,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-29.webp&w=300&x1r=0.655&x2r=0.985&y1r=0.665&y2r=0.965&s=917fd6d89583edd3b319f36c857cf1c2",
-          "color": "#d87043",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-emdGgOs-ZgaivGrmlThXc",
-          "item": "Dame- eller herreskindhandsker",
-          "detail": "1 pcs",
-          "price": 69,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-29.webp&w=300&x1r=0.038&x2r=0.345&y1r=0.665&y2r=0.965&s=520978952ecb25e007436d91a04e14c8",
-          "color": "#8a4f7d",
           "source": "365avisen"
         },
         {
@@ -1357,38 +1337,28 @@
           "detail": "1 pcs",
           "price": 69,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-29.webp&w=300&x1r=0.652&x2r=0.985&y1r=0.334&y2r=0.658&s=ebb23f68ddeeee1a0686e5a614c92d00",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-29.webp&w=300&x1r=0.644&x2r=0.993&y1r=0.334&y2r=0.658&s=a210c6855241aead3f5c0017db71abad",
+          "color": "#d87043",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-H-ZCydNImYHqZJyPoXSzw",
+          "item": "Årskalendere 2027",
+          "detail": "1 pcs",
+          "price": 15,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-29.webp&w=300&x1r=0.337&x2r=0.663&y1r=0.665&y2r=0.965&s=eda1908d7666e0b299cba7c66a1e0171",
+          "color": "#8a4f7d",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-ckoL3SkIYStxOA5z75Ou4",
+          "item": "Garnmarked",
+          "detail": "1 pcs",
+          "price": 10,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-29.webp&w=300&x1r=0.647&x2r=1&y1r=0.665&y2r=0.965&s=daf2b65ce3b7dde5efaa72599f49e476",
           "color": "#3d719b",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-mt3BVKRtiRGZBk4_7P6Cr",
-          "item": "Coop Premium soft toiletpapir eller Luxury strong køkkenrulle",
-          "detail": "1 pcs",
-          "price": 20,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-30.webp&w=300&x1r=0.03&x2r=0.91&y1r=0.06&y2r=0.33&s=d6105ca112f70cde2f7dc41acd26f186",
-          "color": "#b38b32",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-9rYhLUNodpl_2ccTc1tZy",
-          "item": "Kleenex lommeletter",
-          "detail": "1 pcs",
-          "price": 12,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-30.webp&w=300&x1r=0.51&x2r=0.97&y1r=0.66&y2r=0.96&s=2a7c01234541568f9daf622f9b314eec",
-          "color": "#6f7b3c",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-lcxuRfDwduca5Lw1gHknH",
-          "item": "Neutral krops- eller hårpleje",
-          "detail": "50-500 ml",
-          "price": 20,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-30.webp&w=300&x1r=0.66&x2r=0.97&y1r=0.33&y2r=0.66&s=b42f365775bea15904e42c77cdd80c89",
-          "color": "#1f6b4f",
           "source": "365avisen"
         },
         {
@@ -1398,6 +1368,36 @@
           "price": 15,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-30.webp&w=300&x1r=0.04&x2r=0.34&y1r=0.33&y2r=0.66&s=eb4afe288c351a7bce13b6f578942f4b",
+          "color": "#b38b32",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-mt3BVKRtiRGZBk4_7P6Cr",
+          "item": "Coop Premium soft toiletpapir eller Luxury strong køkkenrulle",
+          "detail": "1 pcs",
+          "price": 20,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-30.webp&w=300&x1r=0.03&x2r=0.91&y1r=0.06&y2r=0.33&s=d6105ca112f70cde2f7dc41acd26f186",
+          "color": "#6f7b3c",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-JieHTMzXqPnFWfvVtjZQ0",
+          "item": "Klorin eller Cillit Bang rengøringsmiddel",
+          "detail": "500-750 ml",
+          "price": 25,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-30.webp&w=300&x1r=0.03&x2r=0.49&y1r=0.66&y2r=0.96&s=3d12794a6ef56c63d7058b9f2bd97fe1",
+          "color": "#1f6b4f",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-9rYhLUNodpl_2ccTc1tZy",
+          "item": "Kleenex lommeletter",
+          "detail": "1 pcs",
+          "price": 12,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-30.webp&w=300&x1r=0.51&x2r=0.97&y1r=0.66&y2r=0.96&s=2a7c01234541568f9daf622f9b314eec",
           "color": "#d87043",
           "source": "365avisen"
         },
@@ -1412,23 +1412,33 @@
           "source": "365avisen"
         },
         {
-          "id": "365-JieHTMzXqPnFWfvVtjZQ0",
-          "item": "Klorin eller Cillit Bang rengøringsmiddel",
-          "detail": "500-750 ml",
-          "price": 25,
+          "id": "365-lcxuRfDwduca5Lw1gHknH",
+          "item": "Neutral krops- eller hårpleje",
+          "detail": "50-500 ml",
+          "price": 20,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-30.webp&w=300&x1r=0.03&x2r=0.49&y1r=0.66&y2r=0.96&s=3d12794a6ef56c63d7058b9f2bd97fe1",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-30.webp&w=300&x1r=0.66&x2r=0.97&y1r=0.33&y2r=0.66&s=b42f365775bea15904e42c77cdd80c89",
           "color": "#3d719b",
           "source": "365avisen"
         },
         {
-          "id": "365-1qhXunIcRtK370EWbICDD",
-          "item": "365 minirisk eller Coop vaskemiddel",
-          "detail": "1 l",
-          "price": 22,
+          "id": "365-JOC5Eu4fFj_PlsKrO96t_",
+          "item": "Elvital shampoo",
+          "detail": "1000 ml",
+          "price": 65,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-31.webp&w=300&x1r=0.08&x2r=0.96&y1r=0.02&y2r=0.33&s=8dcc0e83e3c2463f6016c85728c0357f",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-31.webp&w=300&x1r=0.34&x2r=0.65&y1r=0.33&y2r=0.66&s=15e46ded99370dd4a662299dd5a7948e",
           "color": "#b38b32",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-k7r45SnGIt0P_ozU4ok3f",
+          "item": "Stuhr shampoo eller balsam",
+          "detail": "200 ml",
+          "price": 39,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-31.webp&w=300&x1r=0.65&x2r=0.97&y1r=0.33&y2r=0.66&s=406ccff0b8ae5eaba6c63b5d73342ea7",
+          "color": "#6f7b3c",
           "source": "365avisen"
         },
         {
@@ -1438,16 +1448,6 @@
           "price": 65,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-31.webp&w=300&x1r=0.03&x2r=0.5&y1r=0.66&y2r=0.97&s=bf90ebe00435d353a13874a7d0c204d7",
-          "color": "#6f7b3c",
-          "source": "365avisen"
-        },
-        {
-          "id": "365--GDq5L6GRvoFdIhXtPKoQ",
-          "item": "Coop proteinbar eller High5 elektrolyt",
-          "detail": "39-50 g",
-          "price": 10,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-31.webp&w=300&x1r=0.5&x2r=0.97&y1r=0.65&y2r=0.97&s=0417fd5958b4dada212ffe03df9f7abb",
           "color": "#1f6b4f",
           "source": "365avisen"
         },
@@ -1462,43 +1462,23 @@
           "source": "365avisen"
         },
         {
-          "id": "365-k7r45SnGIt0P_ozU4ok3f",
-          "item": "Stuhr shampoo eller balsam",
-          "detail": "200 ml",
-          "price": 39,
+          "id": "365-1qhXunIcRtK370EWbICDD",
+          "item": "365 minirisk eller Coop vaskemiddel",
+          "detail": "1 l",
+          "price": 22,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-31.webp&w=300&x1r=0.65&x2r=0.97&y1r=0.33&y2r=0.66&s=406ccff0b8ae5eaba6c63b5d73342ea7",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-31.webp&w=300&x1r=0.08&x2r=0.96&y1r=0.02&y2r=0.33&s=8dcc0e83e3c2463f6016c85728c0357f",
           "color": "#8a4f7d",
           "source": "365avisen"
         },
         {
-          "id": "365-JOC5Eu4fFj_PlsKrO96t_",
-          "item": "Elvital shampoo",
-          "detail": "1000 ml",
-          "price": 65,
+          "id": "365--GDq5L6GRvoFdIhXtPKoQ",
+          "item": "Coop proteinbar eller High5 elektrolyt",
+          "detail": "39-50 g",
+          "price": 10,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-31.webp&w=300&x1r=0.34&x2r=0.65&y1r=0.33&y2r=0.66&s=15e46ded99370dd4a662299dd5a7948e",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-31.webp&w=300&x1r=0.5&x2r=0.97&y1r=0.65&y2r=0.97&s=0417fd5958b4dada212ffe03df9f7abb",
           "color": "#3d719b",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-qU-o1-jWXp21kBzxJcEgD",
-          "item": "Rose kyllingetoppings",
-          "detail": "150 g",
-          "price": 16,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-32.webp&w=300&x1r=0.038&x2r=0.605&y1r=0.222&y2r=0.551&s=b808f39b7766b56c382ac6a9a1627696",
-          "color": "#b38b32",
-          "source": "365avisen"
-        },
-        {
-          "id": "365-FRr4RhKemMJvGr6vdwplB",
-          "item": "Lillebror ostehaps",
-          "detail": "18 g",
-          "price": 29,
-          "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-32.webp&w=300&x1r=0.042&x2r=0.354&y1r=0.555&y2r=0.957&s=cdb5ef2259a719df6fff8a944363016a",
-          "color": "#6f7b3c",
           "source": "365avisen"
         },
         {
@@ -1508,17 +1488,27 @@
           "price": 10,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-32.webp&w=300&x1r=0.515&x2r=0.902&y1r=0.225&y2r=0.551&s=aa831576725d7b3990d8a7b40ac8a26d",
-          "color": "#1f6b4f",
+          "color": "#b38b32",
           "source": "365avisen"
         },
         {
-          "id": "365-ximozTTw3UNAzeY90yTJL",
-          "item": "Innocent kids smoothies",
-          "detail": "150 ml",
-          "price": 20,
+          "id": "365-qU-o1-jWXp21kBzxJcEgD",
+          "item": "Rose kyllingetoppings",
+          "detail": "150 g",
+          "price": 16,
           "oldPrice": null,
-          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-32.webp&w=300&x1r=0.342&x2r=0.638&y1r=0.555&y2r=0.957&s=9947308525dddc9862fd8261e244ba01",
-          "color": "#d87043",
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-32.webp&w=300&x1r=0.038&x2r=0.605&y1r=0.222&y2r=0.551&s=b808f39b7766b56c382ac6a9a1627696",
+          "color": "#6f7b3c",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-FRr4RhKemMJvGr6vdwplB",
+          "item": "Lillebror ostehaps",
+          "detail": "18 g",
+          "price": 29,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-32.webp&w=300&x1r=0.042&x2r=0.354&y1r=0.555&y2r=0.957&s=cdb5ef2259a719df6fff8a944363016a",
+          "color": "#1f6b4f",
           "source": "365avisen"
         },
         {
@@ -1528,6 +1518,16 @@
           "price": 10,
           "oldPrice": null,
           "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-32.webp&w=300&x1r=0.563&x2r=0.932&y1r=0.555&y2r=0.957&s=aec68b241111eb819a9ab102c11a52b3",
+          "color": "#d87043",
+          "source": "365avisen"
+        },
+        {
+          "id": "365-ximozTTw3UNAzeY90yTJL",
+          "item": "Innocent kids smoothies",
+          "detail": "150 ml",
+          "price": 20,
+          "oldPrice": null,
+          "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFF0rt6YT%2Fp-replacement-Df6S9Co8-32.webp&w=300&x1r=0.342&x2r=0.638&y1r=0.555&y2r=0.957&s=9947308525dddc9862fd8261e244ba01",
           "color": "#8a4f7d",
           "source": "365avisen"
         }
