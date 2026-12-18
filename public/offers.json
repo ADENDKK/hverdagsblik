@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:56:44.774Z",
+  "generatedAt": "2026-12-18T10:31:04.567Z",
   "sources": [
     {
       "store": "SPAR Arden",
@@ -7,46 +7,46 @@
       "latitude": 56.769225,
       "longitude": 9.858268,
       "flyerUrl": "https://spar.dk/ugensavis",
-      "validFrom": "2026-12-11",
-      "validTo": "2026-12-17",
+      "validFrom": "2026-12-18",
+      "validTo": "2026-12-23",
       "offers": [
         {
-          "id": "spar-kærgården-original",
-          "item": "Kærgården Original",
+          "id": "spar-lurpak-smørbar-saltet",
+          "item": "Lurpak Smørbar Saltet",
           "detail": "200 GR",
           "price": 9,
-          "oldPrice": 24.95,
-          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5760466904919.600x600.jpg",
+          "oldPrice": 27.95,
+          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5740900403376.600x600.jpg",
           "color": "#8a4f7d",
           "source": "SPAR Arden"
         },
         {
-          "id": "spar-coca-cola",
-          "item": "Coca-Cola",
-          "detail": "150 CL",
-          "price": 7,
-          "oldPrice": 19.95,
-          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/57045795.600x600.jpg",
+          "id": "spar-gestus-skrabeæg-m-l",
+          "item": "Gestus Skrabeæg M/L",
+          "detail": "10 ST",
+          "price": 18,
+          "oldPrice": null,
+          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5701410396312.600x600.jpg",
           "color": "#3d719b",
           "source": "SPAR Arden"
         },
         {
-          "id": "spar-beau-herregårdsrødkål-1-4",
-          "item": "Beau Herregårdsrødkål 1/4",
-          "detail": "720 GR",
-          "price": 20,
-          "oldPrice": null,
-          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5701018039628.600x600.jpg",
+          "id": "spar-lurpak-smør-saltet",
+          "item": "Lurpak Smør Saltet",
+          "detail": "200 GR",
+          "price": 9,
+          "oldPrice": 27.95,
+          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5740900403383.600x600.jpg",
           "color": "#b38b32",
           "source": "SPAR Arden"
         },
         {
-          "id": "spar-matilde-kakaoskummetmælk",
-          "item": "Matilde Kakaoskummetmælk",
-          "detail": "1 LT",
-          "price": 15,
+          "id": "spar-pepsi-max-pet",
+          "item": "Pepsi Max Pet",
+          "detail": "150 CL",
+          "price": 18,
           "oldPrice": null,
-          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5704062370846.600x600.jpg",
+          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5741000123676.600x600.jpg",
           "color": "#6f7b3c",
           "source": "SPAR Arden"
         }
