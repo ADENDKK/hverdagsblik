@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:31:04.567Z",
+  "generatedAt": "2026-12-21T11:46:41.939Z",
   "sources": [
     {
       "store": "SPAR Arden",
@@ -21,22 +21,22 @@
           "source": "SPAR Arden"
         },
         {
-          "id": "spar-gestus-skrabeæg-m-l",
-          "item": "Gestus Skrabeæg M/L",
-          "detail": "10 ST",
-          "price": 18,
-          "oldPrice": null,
-          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5701410396312.600x600.jpg",
-          "color": "#3d719b",
-          "source": "SPAR Arden"
-        },
-        {
           "id": "spar-lurpak-smør-saltet",
           "item": "Lurpak Smør Saltet",
           "detail": "200 GR",
           "price": 9,
           "oldPrice": 27.95,
           "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5740900403383.600x600.jpg",
+          "color": "#3d719b",
+          "source": "SPAR Arden"
+        },
+        {
+          "id": "spar-gestus-skrabeæg-m-l",
+          "item": "Gestus Skrabeæg M/L",
+          "detail": "10 ST",
+          "price": 18,
+          "oldPrice": null,
+          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5701410396312.600x600.jpg",
           "color": "#b38b32",
           "source": "SPAR Arden"
         },
