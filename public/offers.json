@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:27:18.535Z",
+  "generatedAt": "2026-12-24T11:27:08.885Z",
   "sources": [
     {
       "store": "SPAR Arden",
@@ -7,46 +7,46 @@
       "latitude": 56.769225,
       "longitude": 9.858268,
       "flyerUrl": "https://spar.dk/ugensavis",
-      "validFrom": "2026-12-18",
-      "validTo": "2026-12-23",
+      "validFrom": null,
+      "validTo": null,
       "offers": [
         {
-          "id": "spar-lurpak-smørbar-saltet",
-          "item": "Lurpak Smørbar Saltet",
-          "detail": "200 GR",
+          "id": "spar-knorr-bearnaise-sauce-3x19",
+          "item": "Knorr Bearnaise Sauce 3X19",
+          "detail": "57 GR",
           "price": 9,
-          "oldPrice": 27.95,
-          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5740900403376.600x600.jpg",
+          "oldPrice": null,
+          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/8710604750950.600x600.jpg",
           "color": "#8a4f7d",
           "source": "SPAR Arden"
         },
         {
-          "id": "spar-lurpak-smør-saltet",
-          "item": "Lurpak Smør Saltet",
-          "detail": "200 GR",
+          "id": "spar-knorr-snackpot-bacon-onion",
+          "item": "Knorr Snackpot Bacon&Onion",
+          "detail": "51 GR",
           "price": 9,
-          "oldPrice": 27.95,
-          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5740900403383.600x600.jpg",
+          "oldPrice": null,
+          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/8711327416192.600x600.jpg",
           "color": "#3d719b",
           "source": "SPAR Arden"
         },
         {
-          "id": "spar-gestus-skrabeæg-m-l",
-          "item": "Gestus Skrabeæg M/L",
-          "detail": "10 ST",
-          "price": 18,
+          "id": "spar-maizena-sovsejævner-brun",
+          "item": "Maizena Sovsejævner Brun",
+          "detail": "250 GR",
+          "price": 9,
           "oldPrice": null,
-          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5701410396312.600x600.jpg",
+          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/8718114751962.600x600.jpg",
           "color": "#b38b32",
           "source": "SPAR Arden"
         },
         {
-          "id": "spar-pepsi-max-pet",
-          "item": "Pepsi Max Pet",
-          "detail": "150 CL",
-          "price": 18,
+          "id": "spar-ota-solgryn",
+          "item": "Ota Solgryn",
+          "detail": "1,8 GR",
+          "price": 28,
           "oldPrice": null,
-          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5741000123676.600x600.jpg",
+          "imageUrl": "https://dagrofa-dam.s3.eu-central-1.amazonaws.com/PROD/600x600/5701164710402.600x600.jpg",
           "color": "#6f7b3c",
           "source": "SPAR Arden"
         }
